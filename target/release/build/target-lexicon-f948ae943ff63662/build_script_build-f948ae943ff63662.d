@@ -1,0 +1,8 @@
+/home/trinity/exo/target/release/build/target-lexicon-f948ae943ff63662/build_script_build-f948ae943ff63662.d: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.3/build.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.3/src/data_model.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.3/src/triple.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.3/src/targets.rs
+
+/home/trinity/exo/target/release/build/target-lexicon-f948ae943ff63662/build_script_build-f948ae943ff63662: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.3/build.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.3/src/data_model.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.3/src/triple.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.3/src/targets.rs
+
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.3/build.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.3/src/data_model.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.3/src/triple.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.3/src/targets.rs:

@@ -1,0 +1,10 @@
+/home/trinity/exo/target/release/deps/lock_api-cbcdfc9f90f3bd08.d: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/mutex.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/remutex.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/rwlock.rs
+
+/home/trinity/exo/target/release/deps/liblock_api-cbcdfc9f90f3bd08.rlib: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/mutex.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/remutex.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/rwlock.rs
+
+/home/trinity/exo/target/release/deps/liblock_api-cbcdfc9f90f3bd08.rmeta: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/mutex.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/remutex.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/rwlock.rs
+
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/lib.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/mutex.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/remutex.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/src/rwlock.rs:

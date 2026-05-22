@@ -1,0 +1,14 @@
+/home/trinity/exo/target/release/deps/thiserror-40c384d15b89ac5c.d: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/aserror.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/display.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/var.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/private.rs /home/trinity/exo/target/release/build/thiserror-76bfecf9a8a42762/out/private.rs
+
+/home/trinity/exo/target/release/deps/libthiserror-40c384d15b89ac5c.rlib: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/aserror.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/display.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/var.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/private.rs /home/trinity/exo/target/release/build/thiserror-76bfecf9a8a42762/out/private.rs
+
+/home/trinity/exo/target/release/deps/libthiserror-40c384d15b89ac5c.rmeta: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/aserror.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/display.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/var.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/private.rs /home/trinity/exo/target/release/build/thiserror-76bfecf9a8a42762/out/private.rs
+
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/lib.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/aserror.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/display.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/var.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/private.rs:
+/home/trinity/exo/target/release/build/thiserror-76bfecf9a8a42762/out/private.rs:
+
+# env-dep:OUT_DIR=/home/trinity/exo/target/release/build/thiserror-76bfecf9a8a42762/out

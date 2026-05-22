@@ -1,0 +1,10 @@
+/home/trinity/exo/target/release/deps/foldhash-046f47e034318b89.d: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/fast.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/quality.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/seed.rs
+
+/home/trinity/exo/target/release/deps/libfoldhash-046f47e034318b89.rlib: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/fast.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/quality.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/seed.rs
+
+/home/trinity/exo/target/release/deps/libfoldhash-046f47e034318b89.rmeta: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/fast.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/quality.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/seed.rs
+
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/lib.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/fast.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/quality.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foldhash-0.1.5/src/seed.rs:

@@ -1,0 +1,10 @@
+/home/trinity/exo/target/release/deps/libp2p_tls-673e1733e6fa2b56.d: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/certificate.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/upgrade.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/verifier.rs
+
+/home/trinity/exo/target/release/deps/liblibp2p_tls-673e1733e6fa2b56.rlib: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/certificate.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/upgrade.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/verifier.rs
+
+/home/trinity/exo/target/release/deps/liblibp2p_tls-673e1733e6fa2b56.rmeta: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/certificate.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/upgrade.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/verifier.rs
+
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/lib.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/certificate.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/upgrade.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-tls-0.6.2/src/verifier.rs:

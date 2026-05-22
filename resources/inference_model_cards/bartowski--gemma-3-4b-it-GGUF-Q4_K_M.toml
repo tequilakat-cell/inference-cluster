@@ -1,0 +1,20 @@
+model_id = "bartowski/gemma-3-4b-it-GGUF"
+n_layers = 34
+hidden_size = 2560
+supports_tensor = false
+tasks = ["TextGeneration"]
+family = "gemma"
+quantization = "Q4_K_M"
+base_model = "Gemma 3 4B"
+capabilities = ["text"]
+context_length = 8192
+backends = ["Vulkan", "LlamaCppMetal", "LlamaCppCuda", "MlxCpu"]
+gguf_filename = "gemma-3-4b-it-Q4_K_M.gguf"
+
+[storage_size]
+in_bytes = 2797142016
+
+[sampling_defaults]
+temperature = 1.0
+top_p = 0.95
+top_k = 64

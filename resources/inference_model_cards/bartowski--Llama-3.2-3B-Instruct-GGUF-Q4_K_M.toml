@@ -1,0 +1,19 @@
+model_id = "bartowski/Llama-3.2-3B-Instruct-GGUF"
+n_layers = 28
+hidden_size = 3072
+supports_tensor = false
+tasks = ["TextGeneration"]
+family = "llama"
+quantization = "Q4_K_M"
+base_model = "Llama 3.2 3B"
+capabilities = ["text"]
+context_length = 8192
+backends = ["Vulkan", "LlamaCppMetal", "LlamaCppCuda", "MlxCpu"]
+gguf_filename = "Llama-3.2-3B-Instruct-Q4_K_M.gguf"
+
+[storage_size]
+in_bytes = 2018914304
+
+[sampling_defaults]
+temperature = 0.6
+top_p = 0.9

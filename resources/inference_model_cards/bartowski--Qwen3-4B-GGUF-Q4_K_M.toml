@@ -1,0 +1,21 @@
+model_id = "bartowski/Qwen3-4B-GGUF"
+n_layers = 36
+hidden_size = 2560
+supports_tensor = false
+tasks = ["TextGeneration"]
+family = "qwen3"
+quantization = "Q4_K_M"
+base_model = "Qwen 3 4B"
+capabilities = ["text", "thinking", "thinking_toggle"]
+reasoning_dialect = "suffix"
+context_length = 8192
+backends = ["Vulkan", "LlamaCppMetal", "LlamaCppCuda", "MlxCpu"]
+gguf_filename = "Qwen3-4B-Q4_K_M.gguf"
+
+[storage_size]
+in_bytes = 2622476288
+
+[sampling_defaults]
+temperature = 0.7
+top_p = 0.95
+top_k = 20

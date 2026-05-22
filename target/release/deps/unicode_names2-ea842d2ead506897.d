@@ -1,0 +1,14 @@
+/home/trinity/exo/target/release/deps/unicode_names2-ea842d2ead506897.d: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode_names2-1.3.0/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode_names2-1.3.0/src/jamo.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode_names2-1.3.0/src/iter_str.rs /home/trinity/exo/target/release/build/unicode_names2-7e8b176fa858c4a9/out/generated.rs /home/trinity/exo/target/release/build/unicode_names2-7e8b176fa858c4a9/out/generated_phf.rs /home/trinity/exo/target/release/build/unicode_names2-7e8b176fa858c4a9/out/generated_alias.rs
+
+/home/trinity/exo/target/release/deps/libunicode_names2-ea842d2ead506897.rlib: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode_names2-1.3.0/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode_names2-1.3.0/src/jamo.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode_names2-1.3.0/src/iter_str.rs /home/trinity/exo/target/release/build/unicode_names2-7e8b176fa858c4a9/out/generated.rs /home/trinity/exo/target/release/build/unicode_names2-7e8b176fa858c4a9/out/generated_phf.rs /home/trinity/exo/target/release/build/unicode_names2-7e8b176fa858c4a9/out/generated_alias.rs
+
+/home/trinity/exo/target/release/deps/libunicode_names2-ea842d2ead506897.rmeta: /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode_names2-1.3.0/src/lib.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode_names2-1.3.0/src/jamo.rs /home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode_names2-1.3.0/src/iter_str.rs /home/trinity/exo/target/release/build/unicode_names2-7e8b176fa858c4a9/out/generated.rs /home/trinity/exo/target/release/build/unicode_names2-7e8b176fa858c4a9/out/generated_phf.rs /home/trinity/exo/target/release/build/unicode_names2-7e8b176fa858c4a9/out/generated_alias.rs
+
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode_names2-1.3.0/src/lib.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode_names2-1.3.0/src/jamo.rs:
+/home/trinity/.cache/puccinialin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode_names2-1.3.0/src/iter_str.rs:
+/home/trinity/exo/target/release/build/unicode_names2-7e8b176fa858c4a9/out/generated.rs:
+/home/trinity/exo/target/release/build/unicode_names2-7e8b176fa858c4a9/out/generated_phf.rs:
+/home/trinity/exo/target/release/build/unicode_names2-7e8b176fa858c4a9/out/generated_alias.rs:
+
+# env-dep:OUT_DIR=/home/trinity/exo/target/release/build/unicode_names2-7e8b176fa858c4a9/out
